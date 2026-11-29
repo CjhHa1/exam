@@ -16,7 +16,7 @@ if (!state.gapMigrated) {
 const navBeforeMerge = nav;
 nav = function () {
   navBeforeMerge();
-  $('#nav').insertAdjacentHTML('beforeend', `<button class="${page==='gap'?'active':''}" onclick="go('gap')">笔试补漏</button><a href="interview.html" style="padding:10px">面试导游词 · 朗读</a>`);
+  $('#nav').insertAdjacentHTML('beforeend', `<button class="${page==='gap'?'active':''}" onclick="go('gap')">笔试补漏</button><a href="read-aloud.html" style="padding:10px">原创导游词 · 朗读</a>`);
 };
 const goBeforeMerge = go;
 go = function (p) {
@@ -41,4 +41,4 @@ readArticle=function(id,resume=false){
   if(qs.length) $('.reader').insertAdjacentHTML('beforeend',`<section class="reading-section"><h3>读完练习</h3><button onclick="start(unitQuestions('${id}'),'chapter','章节巩固')">练习本章 ${qs.length} 题</button></section>`);
 };
 const oralBeforeMerge=oral;
-oral=function(){oralBeforeMerge();$('#app').insertAdjacentHTML('afterbegin','<section class="card"><h2>导游词朗读</h2><p>六篇现有范本，支持分段播放与调速。</p><a href="interview.html">进入面试朗读页 →</a></section>')};
+oral=function(){oralBeforeMerge();$('#app').insertAdjacentHTML('afterbegin','<section class="card"><h2>导游词朗读</h2><p>11 篇原创导游词与普通话音频，支持分段播放、调速和断点续听。</p><a href="read-aloud.html">进入原创朗读页 →</a></section>')};

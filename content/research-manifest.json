@@ -1,0 +1,130 @@
+{
+  "checked": "2026-11-29",
+  "source": "https://www.bilibili.com/video/BV1UUYx63EaR/",
+  "advertised_count": 15,
+  "available_parts": 11,
+  "method": "TradingPlatform YtDlpSource / media.to_wav_16k_mono / asr.transcribe, whisper_local medium; 人工提炼、官方资料交叉核对与独立撰稿。",
+  "parts": [
+    {
+      "part": 1,
+      "title": "天安门及天安门广场",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=1",
+      "duration_seconds": 577.643,
+      "asr_backend": "whisper_local",
+      "segment_count": 221,
+      "last_segment_end": 577.58,
+      "transcript_sha256": "ee80ab1816cb651c9eabd840f2adb1ff0b621e5f8cacfb0e81d2dabf35f8ccd0",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 2,
+      "title": "故宫",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=2",
+      "duration_seconds": 311.078,
+      "asr_backend": "whisper_local",
+      "segment_count": 117,
+      "last_segment_end": 311.02,
+      "transcript_sha256": "e133683b7ba333a2fb4d0676adb054907fdc1bac9d09c1b48736e372071b217e",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 3,
+      "title": "明十三陵",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=3",
+      "duration_seconds": 1051.355,
+      "asr_backend": "whisper_local",
+      "segment_count": 421,
+      "last_segment_end": 1051.26,
+      "transcript_sha256": "ae8d197adc423bdec97cf571b833c0ddd7cd82f12cce39f2c99270b7d76a52dc",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 4,
+      "title": "天坛",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=4",
+      "duration_seconds": 946.772,
+      "asr_backend": "whisper_local",
+      "segment_count": 351,
+      "last_segment_end": 946.62,
+      "transcript_sha256": "fc01de5951029cde141be2f74e948752de8aa3931b06b7a0e74bd3e4ff9e0c9d",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 5,
+      "title": "颐和园",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=5",
+      "duration_seconds": 1016.176,
+      "asr_backend": "whisper_local",
+      "segment_count": 388,
+      "last_segment_end": 1016.12,
+      "transcript_sha256": "8138bbbe2cd98b86177bf50f17ef1691c6dc18f6e2fbdc57d063025db7ab344f",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 6,
+      "title": "长城 · 八达岭",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=6",
+      "duration_seconds": 489.036,
+      "asr_backend": "whisper_local",
+      "segment_count": 203,
+      "last_segment_end": 488.98,
+      "transcript_sha256": "0a1c11e2ed0f541860cd1e1250441de737f4290eeff3dea038978680c2611cca",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 7,
+      "title": "北京中轴线",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=7",
+      "duration_seconds": 401.682,
+      "asr_backend": "whisper_local",
+      "segment_count": 154,
+      "last_segment_end": 401.6,
+      "transcript_sha256": "3b5398e6473a39599318ce346de662d6b837637379b8f177f672c829ac85e398",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 8,
+      "title": "周口店北京人遗址",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=8",
+      "duration_seconds": 519.338,
+      "asr_backend": "whisper_local",
+      "segment_count": 187,
+      "last_segment_end": 519.22,
+      "transcript_sha256": "f70fd3465014fb2cdc1862ea55a68e25270ddff8d95b152eabd356e77a587542",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 9,
+      "title": "北海公园",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=9",
+      "duration_seconds": 385.15,
+      "asr_backend": "whisper_local",
+      "segment_count": 164,
+      "last_segment_end": 385.02,
+      "transcript_sha256": "cb0d17b146c5dbbc47c15f0989abd3111cac7907de1407cf455eef830bc5032f",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 10,
+      "title": "北京大运河",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=10",
+      "duration_seconds": 315.977,
+      "asr_backend": "whisper_local",
+      "segment_count": 120,
+      "last_segment_end": 315.96,
+      "transcript_sha256": "82b7f7ffaaff818f12c01357da56809ac749a81f3d6d83619e23222741410048",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    },
+    {
+      "part": 11,
+      "title": "恭王府",
+      "url": "https://www.bilibili.com/video/BV1UUYx63EaR?p=11",
+      "duration_seconds": 369.337,
+      "asr_backend": "whisper_local",
+      "segment_count": 147,
+      "last_segment_end": 369.29,
+      "transcript_sha256": "221f806db05e0a92d69e40c58c006009a2e3601c27d0e61f70cc8b5a6f4fc932",
+      "status": "已完整处理音频、提炼要点并编写原创稿"
+    }
+  ]
+}
