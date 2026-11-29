@@ -13,10 +13,18 @@ if (!state.gapMigrated) {
     save();
   } catch { /* 旧数据不可读时保留原存储，主站仍可使用。 */ }
 }
-const navBeforeMerge = nav;
+// 主导航按学习任务分组；保留原页面和学习记录。
 nav = function () {
-  navBeforeMerge();
-  $('#nav').insertAdjacentHTML('beforeend', `<button class="${page==='gap'?'active':''}" onclick="go('gap')">笔试补漏</button><a href="read-aloud.html" style="padding:10px">原创导游词 · 朗读</a>`);
+  const groups = [
+    {id:'home',title:'今日练习',pages:[['home','今日练习']]},
+    {id:'learn',title:'知识学习',pages:[['learn','章节学习'],['knowledge','考点索引'],['reading','阅读笔记'],['resources','教材资料'],['sources','核验依据']]},
+    {id:'mock',title:'笔试训练',pages:[['mock','模拟考试'],['past','历年题'],['gap','专项补漏']]},
+    {id:'wrong',title:'错题复习',pages:[['wrong','错题与不熟悉']]},
+    {id:'oral',title:'面试备考',pages:[['oral','面试备考']]}
+  ];
+  const current=groups.find(g=>g.pages.some(([id])=>id===page));
+  $('#nav').setAttribute('aria-label','主导航');
+  $('#nav').innerHTML='<div class="main-nav">'+groups.map(g=>`<button ${current===g?'class="active" aria-current="page"':''} onclick="go('${g.id}')">${g.title}</button>`).join('')+'<a class="nav-link" href="read-aloud.html">导游词朗读</a></div>'+(current?.pages.length>1?'<div class="section-nav" role="group" aria-label="'+current.title+'栏目">'+current.pages.map(([id,title])=>`<button ${page===id?'class="active" aria-current="page"':''} onclick="go('${id}')">${title}</button>`).join('')+'</div>':'');
 };
 const goBeforeMerge = go;
 go = function (p) {
@@ -41,4 +49,7 @@ readArticle=function(id,resume=false){
   if(qs.length) $('.reader').insertAdjacentHTML('beforeend',`<section class="reading-section"><h3>读完练习</h3><button onclick="start(unitQuestions('${id}'),'chapter','章节巩固')">练习本章 ${qs.length} 题</button></section>`);
 };
 const oralBeforeMerge=oral;
-oral=function(){oralBeforeMerge();$('#app').insertAdjacentHTML('afterbegin','<section class="card"><h2>导游词朗读</h2><p>11 篇原创导游词与普通话音频，支持分段播放、调速和断点续听。</p><a href="read-aloud.html">进入原创朗读页 →</a></section>')};
+oral=function(){
+  oralBeforeMerge();
+  $('#app').insertAdjacentHTML('afterbegin',`<section class="card"><h2>面试备考</h2><p>先熟悉讲解与口答，再听读练习；下方可随机抽题计时。</p><div class="grid"><a class="entry-link" href="interview.html"><strong>背诵范本与口答题 →</strong><span>六篇景区范本、游览路线与面试问答</span></a><a class="entry-link" href="read-aloud.html"><strong>导游词朗读 →</strong><span>11 篇原创讲解 · 分段播放、调速与续听</span></a></div></section>`);
+};
